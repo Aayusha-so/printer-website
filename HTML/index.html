@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html>
+
+<head><!--linking all needed CSS and JS with the HTML file-->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../CSS/home.css">
+  <link rel="stylesheet" href="../CSS/home1.css">
+  <link rel="stylesheet" href="../CSS/nav.css">
+  <script src="../JS/popup.js"></script>
+  <title>Home</title>
+</head>
+<style>
+  /*Importing a font*/
+  @font-face {
+    font-family: Apple Symbols;
+    src: url(../Assets/Montserrat-Medium.ttf);
+  }
+
+  /*Making smooth scroll*/
+  * {
+    scroll-behavior: smooth;
+  }
+
+  /*positioning the quote*/
+  .section1 {
+    height: 700px;
+    width: 100%;
+    background-image: url(../Assets/images/Background.jpg);
+    display: flex;
+    object-fit: cover;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    box-shadow: 0px 2px 2px black;
+  }
+
+  /*Justifying the quote*/
+  .quote {
+    display: flex;
+    flex-direction: column;
+    font-family: Apple Symbols;
+    width: 45%;
+    text-align: justify;
+    margin-left: 50px;
+    justify-content: center;
+    color: #2f2626;
+  }
+
+  /*Styling the quote*/
+  .quote h1 {
+    font-size: 36px;
+  }
+
+  /*Styling the quote*/
+  .quote p {
+    margin-top: -20px;
+    font-size: 20px;
+    text-align: right;
+  }
+
+  /*Styling the quote*/
+  .quote a {
+    color: #2f2626;
+    text-decoration: none;
+  }
+
+  /*Styling the quote*/
+  .quote a:hover {
+    text-decoration: underline;
+  }
+
+  /*Positioning the title*/
+  .feat-title {
+    font-size: 35px;
+    font-family: Apple Symbols;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  /*making the slider horizontal*/
+  .feature {
+    display: flex;
+    justify-content: center;
+  }
+
+  /*making the slider slide*/
+  .content-grid1 {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    margin-left: 0 0 10px 7px;
+    padding: 10px 0;
+    overflow: hidden;
+    scroll-behavior: smooth;
+  }
+
+  /*adjusting the items*/
+  .items {
+    height: 500px;
+    transform-origin: top;
+  }
+
+  /*adjusting the items*/
+  .items h1 {
+    white-space: nowrap;
+  }
+
+  /*adjusting the items*/
+  .feat {
+    width: fit-content;
+    margin: 0 15px;
+    padding: 0 15px;
+  }
+
+  /*positioning and styling the slider buttons*/
+  .slider-btn {
+    position: relative;
+    cursor: pointer;
+    border-radius: 3px;
+    border: 1px solid #2f2626;
+    background-color: #2f2626;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    padding: 0 5px;
+    align-items: center;
+    color: white;
+    z-index: 1;
+    transition: 0.2s;
+  }
+
+  /*styling the slider buttons*/
+  .slider-btn:hover {
+    color: #2f2626;
+    background-color: white;
+  }
+
+  /*positioning the left slider button*/
+  #btn_1 {
+    left: 0;
+  }
+
+  /*positioning the right slider button*/
+  #btn_2 {
+    right: 0;
+  }
+</style>
+
+<body>
+  <nav>
+    <div class="nav-content"><!--creating the content container-->
+      <div class="nav-left"><!--Left side of container-->
+        <img src="../Assets/logo.png"><!--logo-->
+      </div>
+      <div class="nav-right"><!--right side of container-->
+        <a href="index.html" class="active">Home</a><!--Nav links-->
+        <a href="Product.html">Products</a>
+        <a href="blog.html">Blog</a>
+        <a href="aboutus.html">About</a>
+        <a href="research.html">Research</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="main-content">
+    <div class="section1"><!--header-->
+      <div class="quote"><!--quote-->
+        <h1>"Print Perfection Starts Here: Your Ultimate Destination for Precision Printing Solutions!"</h1>
+        <p>Aastha Aryal</p>
+        <a href="products.html"><!--redirects to products page-->
+          <h2>Get your printer  today and get a chance of 20% cash back on your first order</h2>
+        </a>
+      </div>
+    </div>
+    <p class="feat-title">Featured Products</p><!--title of slider-->
+    <div class="feature">
+      <a class="slider-btn" id="btn_1" href="#scroll1"><</a><!--button to scroll-->
+          <div class="content-grid1"><!--actual slider-->
+            <div class="items feat" id="scroll1"><!--item in slider-->
+              <a href="Detail.html">
+                <span class="product-desc">High-yield pigment ink bottles
+                  Copy and print speed up to 34 ppm (15 ipm)
+                  Network connectivity
+                  Epson iPrint
+                  ADF and 2-line LCD screen
+                  Warranty of 1 year or 50,000 pages, whichever comes first</span>
+                <img class="img" src="../Assets/images/Printer1.jpeg">
+                <h1>Epson M200</h1>
+                <h3 style="font-weight: bold;">Rs. 18000</h3>
+              </a>
+              <button onclick="popup('Thank you ', 'Item added to the cart')">Add to Cart</button>
+            </div>
+
+            <div class="items feat"><!--item in slider-->
+              <a href="Detail.html">
+                <span class="product-desc">- Up to 30ppm print speed.
+                  - Automatic 2-sided (duplex) printing.
+                  - 35-sheet Automatic Document Feeder (ADF).
+                  - 600 x 600 dpi, HQ1200 (2400 x 600 dpi) quality
+                  - Wired and Wireless Network + Wi-Fi direct.
+                  - Mobile device print and scan capability.
+                  - High yield-toners (Up to 2,600 pages)
+                  - 1 Year Warranty</span>
+                <img class="img" src="../Assets/images/Printer2.jpeg">
+                <h1>Laser Printer</h1>
+                <h3 style="font-weight: bold;">Rs. 1200</h3>
+              </a>
+              <button onclick="popup('Thank you ','Item added to the cart')">Add to Cart</button>
+            </div>
+
+            <div class="items feat"><!--item in slider-->
+              <a href="Detail.html">
+                <span class="product-desc">15 Paise cost per print (CPP)4
+                  Compact integrated tank design
+                  High-yield pigment ink bottle
+                  Spill-free, error-free refilling
+                  Print speed up to 39ppm (20ipm)
+                  Print, scan, copy
+                  WiFi, WiFi Direct, Ethernet
+                  Auto duplex printing</span>
+                <img class="img" src="../Assets/images/Printer 3.jpeg">
+                <h1>InkTank Printer</h1>
+                <h3 style="font-weight: bold;">Rs. 2000</h3>
+              </a>
+              <button onclick="popup('Thank you','Item added to the cart')">Add to Cart</button>
+            </div>
+
+            <div class="items feat"><!--item in slider-->
+              <a href="Detail.html">
+                <span class="product-desc">Print Speed: up to 30ppm; Mono
+                  Hi-Speed USB 2.0 interface for local connectivity
+                  Automatic Duplexing (two sided printing)
+                  Print Technology: Electrophotographic Laser
+                  250-sheet capacity tray adjustable for letter or legal, plus a manual
+                  feed slot for envelope printing
+                  Print Resolution (maximum): Up to 2400 x 600 dpi
+                  Printer Output Type: Monochrome
+                  Printing Technology: Laser
+                  Brand: Brother
+                  1 Year Warranty</span>
+                <img class="img" src="../Assets/images/Printer 4.jpeg">
+                <h1>HL-L2320D</h1>
+                <h3 style="font-weight: bold;">Rs. 1000</h3>
+              </a>
+              <button onclick="popup('Thank you','Item added to the cart')">Add to Cart</button>
+            </div>
+
+            <div class="items feat"><!--item in slider-->
+              <a href="Detail.html">
+                <span class="product-desc">*Fast 24-pin, 136-column dot matrix printer that offers outstanding reliability and an extremely low total cost of ownership (TCO).
+
+                  -Fast print speed: USD speed of 550 characters/second at 10 characters per inch
+                  -Increased reliability: Mean time between failure of 25,000 power-on hours
+                  -Flexible printing: 24-pin, 136-column dot matrix printer
+                  -Increased number of copies: Now original plus six copies</span>
+                <img class="img" src="../Assets/images/Printer 5.jpeg">
+                <h1>Dot Matrix Printer</h1>
+                <h3 style="font-weight: bold;">Rs. 1000</h3>
+              </a>
+              <button onclick="popup('Thank you','Item added to the cart')">Add to Cart</button>
+            </div>
+
+            <div class="items feat"><!--item in slider-->
+              <a href="Detail.html">
+                <span class="product-desc">High-resolution printing (up to 300 x 600 dpi)
+                  Convenient, drop-in rolls. No ink or toner needed</span>
+                <img class="img" src="../Assets/images/Printer 6.jpeg">
+                <h1>Labeling Printer</h1>
+                <h3 style="font-weight: bold;"><span style="text-decoration:line-through;">Rs. 2100</span><br> Rs. 1999</h3>
+              </a>
+              <button onclick="popup('Thank you','Item added to the cart')">Add to Cart</button>
+            </div>
+
+            <div class="items feat"><!--item in slider-->
+              <a href="Detail.html">
+                <span class="product-desc">High-yield pigment ink bottles
+                  Copy and print speed up to 34 ppm (15 ipm)
+                  Network connectivity
+                  Epson iPrint
+                  ADF and 2-line LCD screen
+                  Warranty of 1 year or 50,000 pages, whichever comes first</span>
+                <img class="img" src="../Assets/images/Printer 7.jpeg">
+                <h1>Inkjet Printer</h1>
+                <h3 style="font-weight: bold;">Rs. 1250</h3>
+              </a>
+              <button onclick="popup('Thank you','Item added to the cart')">Add to Cart</button>
+            </div>
+
+            <div class="items feat" id="scroll2">
+              <a href="Detail.html"><!--item in slider-->
+                <span class="product-desc">Cost per print 13 Paisa (black)* and 29 Paisa (colour)*
+                  Print, scan, copy
+                  Compact integrated tank design
+                  High yield ink bottles
+                  Spill-free, error-free refilling
+                  Wi-Fi & Wi-Fi Direct
+                  Seamless setup via Epson Smart Panel
+                  Borderless printing up to 4R
+                  Powered by Epson Heat-Free Technology</span>
+                <img class="img" src="../Assets/images/Printer 8.jpeg">
+                <h1>Epson EcoTank L3250</h1>
+                <h3 style="font-weight: bold;">Rs. 1300</h3>
+              </a>
+              <button onclick="popup('Thank you','Item added to the cart')">Add to Cart</button>
+            </div>
+          </div>
+          <a class="slider-btn" id="btn_2" href="#scroll2">></a><!--button to scroll-->
+    </div>
+  </div>
+  <footer>
+    <div class="footer-content"><!--Main footer content container-->
+      <div class="footer-left"><!--left side of container-->
+        <div class="footer-desc"><!--Footer links-->
+          <h2 class="footer-header">About</h2>
+          <a class="footer-link" href="#">Terms and Policies</a>
+          <a class="footer-link" href="#">Careers</a>
+          <a class="footer-link" href="#">Investors</a>
+          <a class="footer-link" href="#">Sellers License</a>
+          <a class="footer-link" href="#">Legal Imprint</a>
+        </div>
+        <div class="footer-desc">
+          <h2 class="footer-header">Help</h2>
+          <a class="footer-link" href="#">Products Supply</a>
+          <a class="footer-link" href="#">Gift Cards</a>
+          <a class="footer-link" href="#">Payments</a>
+          <a class="footer-link" href="#">Location</a>
+        </div>
+        <div class="footer-desc">
+          <h2 class="footer-header">Socials</h2>
+          <a class="footer-social" href="#"><i class="icon-facebook">printer shop.69</i></a>
+          <a class="footer-social" href="#"><i class="icon-instagram">@printer_shop101</i></a>
+          <a class="footer-social" href="#"><i class="icon-twitter">@printer.shop69</i></a>
+          <a class="footer-social" href="#"><i class="icon-twitch">printer_shop101</i></a>
+        </div>
+      </div>
+
+      <div class="footer-right"><!--Right side of container-->
+        <h2 class="footer-header" style="text-align:center;">FeedBack</h2><!--title of form-->
+        <form name="feedback"><!--Feedback form-->
+          <h3 class="form-header">Name</h3>
+          <input name="fname" type="text" class="feedback-input" placeholder="First Name">
+          <input name="lname" type="text" class="feedback-input" placeholder="Last Name" style="margin-left:20px"><br>
+          <h3 class="form-header">Contact</h3>
+          <input name="email" type="text" class="feedback-input" placeholder="Email">
+          <input name="phone" type="number" class="feedback-input" placeholder="Phone Number"
+            style="margin-left:20px"><br>
+          <h3 class="form-header">Message</h3>
+          <input name="text" class="feedback-input msg" placeholder="Comment"><br>
+          <button type="button" onclick="validateform()"
+            class="submit-form">Submit</button><!--on submit, shows suitable message as popup-->
+        </form>
+        <!--Script to validate form-->
+        <script>
+          function validateform() {
+            var fname = document.forms['feedback']['fname'].value
+            var lname = document.forms['feedback']['lname'].value
+            var phone = document.forms['feedback']['phone'].value
+            var mail = document.forms['feedback']['email'].value
+            var msg = document.forms['feedback']['text'].value
+            if (fname == "" || lname == "" || phone == "" || mail == "" || msg == "") {
+              popup("Error!", "Empty Fields were detected!")
+            }
+            else {
+              popup("Notice", "Thank you for your feedback!")
+            }
+          }
+        </script>
+      </div>
+    </div>
+  </footer>
+  <div class="popup" id="alert"><!--popup div-->
+    <div class="popup-text"><!--The white text box in middle-->
+      <div class="popup-upper"><!--Topic of popup-->
+        <h1 id="popup-header">Text</h1>
+        <button onclick="closepopup()"><i class="icon-cancel"></i></button><!--Close Popup button-->
+      </div>
+      <p id="popup-desc">Text</p><!--popup description-->
+    </div>
+  </div>
+</body>
+
+</html>

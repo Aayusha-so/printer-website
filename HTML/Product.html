@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Description" content="Product page">
+    <meta name="keyword" content="Products">
+    <meta name="Aurthor" content="Aayusha">
+    <link rel="stylesheet" href="../CSS/home.css">
+    <link rel="stylesheet" href="../CSS/home1.css">
+    <link rel="stylesheet" href="../CSS/nav.css">
+    <link rel="stylesheet" href="../CSS/product.css">
+    <script src="../JS/popup.js"></script>
+
+    <title>Product Page</title>
+     
+</head>
+<style>
+    /*a hover effect will implement when pointed to the each product*/
+   .hover-element:hover
+   {
+    background-color: grey;
+   }
+   body
+   {
+    background-color: 	rgb(243,250,253);
+   }
+
+    /*applying css in the table content*/ 
+    table{
+        border: none;
+        border-collapse: separate;
+        border-spacing: 50px;
+    }
+    /*to add border margin and padding in each row of table */
+    td 
+    {
+        border: 2px solid black; 
+        margin: 20px;
+        padding: 10px;
+        border-style: inset;
+        text-align: center;
+        font-size: large;
+        font-weight: bold;
+        box-shadow: 5px 6px 8px black;
+        
+    }
+       
+            
+    /*to decorate the content inside anchor tag*/
+     a{
+        text-decoration: none;
+        color: blueviolet;
+       
+     }   
+    
+     /*CSS for styling add to card button*/
+    button
+    {
+        border-color: brown;
+        background-color: purple;
+        color: white;
+        margin: auto;
+        padding: 0%;
+        width: 100px;
+        height: 2x;
+    }
+    /*setting the height and weigth of every images in the page*/
+    img
+    {
+        height: 200px;
+        width: 200px;
+    }
+    
+    
+</style>
+
+<body>
+
+    <nav>
+        <div class="nav-content"><!--creating the content container-->
+          <div class="nav-left"><!--Left side of container-->
+            <img src="../Assets/Logo.png"><!--logo-->
+          </div>
+          <div class="nav-right"><!--right side of container-->
+            <a href="index.html" class="active">Home</a><!--Nav links-->
+            <a href="Product.html">Products</a>
+            <a href="Blog.html">Blog</a>
+            <a href="aboutus.html">About</a>
+            <a href="research.html">Research</a>
+          </div>
+        </div>
+      </nav>
+     <!--Inline css for setting color font size and font weight-->
+    <div style="color: brown; font-size: larger; font-weight: bolder; text-align: center;">
+        <h1>Our Products</h1>
+    </div> 
+      
+    <!--A table tag with table row and table data is used to put product in row-->
+       <table>
+            <tr>
+               
+                <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/canon inkjet.png" alt="image pf canon printer">
+                      Canon inkjet printer<br>Rs 20,000<colspan="1px"><small><del> Rs30,999</del></span></small></colspan></br><br>
+                      <button>Add to cart</button></a>
+                </td>
+               
+                    <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/EEpson inkjet.jpg" alt="image pf canon printer" >
+                        Epson inkjet printer<br>Rs 26,999.00</br><br><button>Add to cart</button></a>
+                    </td>
+                
+                    <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/hp inkjet.jpeg" alt="image pf canon printer">
+                       Hp inkjet printer<br>Rs 20,999.00</br><br><button>Add to cart</button></a>
+                    </td>
+                
+                <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/brother inkjet.jpg" alt="image pf canon printer" >
+                    Brother inkjet printer<br>Rs 25,999.00</br><br><button>Add to cart</button></a>
+                </td>
+            
+            </tr>
+
+
+            <tr>
+
+                <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/samsung inkjet.jpeg "alt="image pf canon printer">
+                   Samsung inkjet printer <br>Rs 33,999<small><del>Rs 35,999.00</del></small></br><br><button>Add to cart</button></a>
+                </td>
+
+                    <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/canon dot.jpg" alt="image pf canon printer" >
+                     Canon dot-printer<br>Rs 30,999.00</br><br><button>Add to cart</button></a>
+                    </td>
+
+                    <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/epson dot.jpg" alt="image pf canon printer" >
+                     Epson dot-printer<br>Rs 29,999<small><del>Rs 30,999.00</del></small></br><br><button>Add to cart</button></a>
+                    </td>
+
+               <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/hp dot.png" alt="image pf canon printer" >
+                    Hp dot-printer<br>Rs 25,000<small><del>Rs 26,999.00</del></small></br><br><button>Add to cart</button></a>
+               </td>
+
+            </tr>    
+               
+                <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/brother dot.jpg" alt="image pf canon printer" >
+                   Brother dot-printer <br>Rs 30,999.00</br><br><button>Add to cart</button></a>
+                </td>
+
+                    <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/samsung dot.jpeg" alt="image pf canon printer">
+                       Samsung dot-printer<br>Rs 22,000<small><del>Rs 22,999.00</del></small></br><br><button>Add to cart</button></a>
+                    </td>
+
+                    <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/laser.jpg" alt="image of laser printer">
+                      Laser printer<br>Rs 50,000<br><button>Add to cart</button></a>
+                    </td>
+
+                <td class="hover-element"><a href="Detail.html"><img src="../Assets/images/computer laser printer.jpg" alt="image of computer lase printer">
+                  Computer Laser Printer <br>Rs 52,000<br><button>Add to cart</button></a>
+                </td>
+            
+            </tr>
+        </table>
+
+        <footer>
+            <div class="footer-content"><!--Main footer content container-->
+              <div class="footer-left"><!--left side of container-->
+                <div class="footer-desc"><!--Footer links-->
+                  <h2 class="footer-header">About</h2>
+                  <a class="footer-link" href="#">Terms and Policies</a>
+                  <a class="footer-link" href="#">Careers</a>
+                  <a class="footer-link" href="#">Investors</a>
+                  <a class="footer-link" href="#">Sellers License</a>
+                  <a class="footer-link" href="#">Legal Imprint</a>
+                </div>
+                <div class="footer-desc">
+                  <h2 class="footer-header">Help</h2>
+                  <a class="footer-link" href="#">Products Supply</a>
+                  <a class="footer-link" href="#">Gift Cards</a>
+                  <a class="footer-link" href="#">Payments</a>
+                  <a class="footer-link" href="#">Location</a>
+                </div>
+                <div class="footer-desc">
+                  <h2 class="footer-header">Socials</h2>
+                  <a class="footer-social" href="#"><i class="icon-facebook">printer shop.69</i></a>
+                  <a class="footer-social" href="#"><i class="icon-instagram">@printer_shop101</i></a>
+                  <a class="footer-social" href="#"><i class="icon-twitter">@printer.shop69</i></a>
+                  <a class="footer-social" href="#"><i class="icon-twitch">printer_shop101</i></a>
+                </div>
+              </div>
+        
+              <div class="footer-right"><!--Right side of container-->
+                <h2 class="footer-header" style="text-align:center;">FeedBack</h2><!--title of form-->
+                <form name="feedback"><!--Feedback form-->
+                  <h3 class="form-header">Name</h3>
+                  <input name="fname" type="text" class="feedback-input" placeholder="First Name">
+                  <input name="lname" type="text" class="feedback-input" placeholder="Last Name" style="margin-left:20px"><br>
+                  <h3 class="form-header">Contact</h3>
+                  <input name="email" type="text" class="feedback-input" placeholder="Email">
+                  <input name="phone" type="number" class="feedback-input" placeholder="Phone Number"
+                    style="margin-left:20px"><br>
+                  <h3 class="form-header">Message</h3>
+                  <input name="text" class="feedback-input msg" placeholder="Comment"><br>
+                  <button type="button" onclick="validateform()"
+                    class="submit-form">Submit</button><!--on submit, shows suitable message as popup-->
+                </form>
+                <!--Script to validate form-->
+                <script>
+                  function validateform() {
+                    var fname = document.forms['feedback']['fname'].value
+                    var lname = document.forms['feedback']['lname'].value
+                    var phone = document.forms['feedback']['phone'].value
+                    var mail = document.forms['feedback']['email'].value
+                    var msg = document.forms['feedback']['text'].value
+                    if (fname == "" || lname == "" || phone == "" || mail == "" || msg == "") {
+                      popup("Error!", "Empty Fields were detected!")
+                    }
+                    else {
+                      popup("Notice", "Thank you for your feedback!")
+                    }
+                  }
+                </script>
+              </div>
+            </div>
+          </footer>
+          <div class="popup" id="alert"><!--popup div-->
+            <div class="popup-text"><!--The white text box in middle-->
+              <div class="popup-upper"><!--Topic of popup-->
+                <h1 id="popup-header">Text</h1>
+                <button onclick="closepopup()"><i class="icon-cancel"></i></button><!--Close Popup button-->
+              </div>
+              <p id="popup-desc">Text</p><!--popup description-->
+            </div>
+          </div>
+
+
+    </body>
+</html>

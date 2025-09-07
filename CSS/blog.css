@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    justify-content: center;
+    text-align: center;
+
+}
+body{
+    min-height: 100%;
+    background-image: url(fullbackground.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+.paragraph{
+     position: flex; justify-content: center;
+     padding-left: 20%;padding-right: 20%;
+}
+
+
+
+
+
+
+    

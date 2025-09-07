@@ -1,0 +1,107 @@
+/ Navigation */
+nav{
+    display: flex;
+    border-bottom: 1px solid var(--color--red);
+    font-family: sans-serif;
+    width: auto;
+    position: sticky;
+    align-items: center;
+    height: 70px;
+    top:0px;
+    background-color: white;
+    z-index: 999;
+}
+.nav-menu-mobile{
+    display: none;
+}
+.links{
+    text-decoration: none;
+    color: black;
+    margin-left: 40px;
+}
+.links:hover{
+    color: white;
+}
+.nav-menu{
+    font-size: 18px;
+    position: relative;
+    margin-left:auto;
+    margin-right: 5%;
+}
+.nav-menu a{
+    margin-right: 40px;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+.nav-menu a:hover {
+    color: var(--color--red);
+    border-radius: 20px;
+    transition: 0.2s;
+}
+.logo{
+    width: auto;
+    height: 90px;
+    margin-right: auto;
+}
+/* screenshots of reference website */
+.research-page .photo1{
+    text-align: center;
+}
+
+.research-page .photo2{
+    text-align: center;
+}
+
+.research-page .photo3{
+    text-align: center;
+}
+
+.research-page .photo4{
+    text-align: center;
+}
+
+.research-page .photo5{
+    text-align: center;
+}
+
+.research-page .photo6{
+    text-align: center;
+}
+
+
+.photos p{
+    text-align: left;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    margin-left: 19rem;
+    margin-right: 10rem;
+}
+
+/* heading of image */
+.photos h1{
+    text-align: left;
+    margin-left: 19rem;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    text-decoration: underline overline 2px solid white;
+    text-decoration-style: double;
+}
+
+/* border to photos of websites */
+.photos img{
+    border: 2px solid whitesmoke;
+    border-radius: 10px;
+    
+}
+
+/* heading */
+.research-page h6{
+    margin-top: 50px;
+    font-size: 2rem;
+    color: white;
+    text-align: center;
+    font-weight: 650px;
+
+}
+
